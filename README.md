@@ -1,7 +1,8 @@
-# イラストギャラリー (minagal)
+# ミナ・エウレカ イラスト目録
 
-青い髪のオリジナルヒロインを描いたイラストレーション全15点のギャラリーサイト。
-ビルドステップ不要の純粋な静的サイトです(HTML + CSS + Vanilla JS のみ、依存パッケージなし)。
+## 対象
+
+オリジナルキャラクターを描いたイラストを収録する静的サイトです。HTML、CSS、JavaScript で構成し、ビルド工程を必要としません。
 
 ## 構成
 
@@ -18,7 +19,7 @@ images/
 
 ## Cloudflare Pages へのデプロイ設定
 
-このリポジトリはビルド不要なので、以下の設定で必ずデプロイが成功します。
+配信に使用する設定は次のとおりです。
 
 | 設定項目 | 値 |
 |---|---|
@@ -41,26 +42,19 @@ python3 -m http.server 8000
 # → http://localhost:8000
 ```
 
-## 特徴
+## 閲覧仕様
 
-- 依存ゼロ・ビルド不要(デプロイ失敗要因を排除)
-- 画像は WebP に最適化済み(元PNG 約33MB → 約3.5MB)
-- サムネイル + フルサイズの2段構成で高速表示(遅延読み込み、隣接画像の先読み)
+- 配信用画像を WebP 形式で収録しています。
+- 一覧用画像と拡大表示用画像を分け、遅延読み込みと隣接画像の先読みを使用します。
 - ネイティブ `<dialog>` によるライトボックス(キーボード操作、スワイプ、フォーカス管理)
 - JS 無効環境でも全作品閲覧可能(プログレッシブエンハンスメント)
 - アクセシビリティ対応(altテキスト、スキップリンク、`prefers-reduced-motion`)
 - OGP / 構造化データ / セキュリティヘッダー設定済み
 
-<!-- ecosystem:begin (自動生成: gentaron/infocollect の ecosystem/registry.json から。手で直さない) -->
+<!-- ecosystem:begin -->
 
-## つながり
+## 関連資料
 
-gentaron のリポジトリ群のうち **遊びと実験** の一つ。青い髪のヒロインのイラストギャラリー。
-
-- **受け取る**: [image](https://github.com/gentaron/image)（キャラクターアート）
-- **同じ島**: [fpsgame](https://github.com/gentaron/fpsgame)、[1million](https://github.com/gentaron/1million)、[hennanotes](https://github.com/gentaron/hennanotes)、[game-of-mina](https://github.com/gentaron/game-of-mina)、[OCAI](https://github.com/gentaron/OCAI)
-- **前身**: [dreamy-image-gallery-paradise](https://github.com/gentaron/dreamy-image-gallery-paradise)
-
-全体の地図 → [ecosystem](https://github.com/gentaron/infocollect/blob/HEAD/ecosystem/README.md)
+画像素材は `image` から受け取り、先行試作は `dreamy-image-gallery-paradise` に収録されています。
 
 <!-- ecosystem:end -->
